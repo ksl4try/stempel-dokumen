@@ -1,0 +1,38 @@
+﻿$ apksigner verify --verbose --print-certs dist/stempel-dokumen-release.apk
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Stempel Dokumen Lokal, OU=QA, O=Lokal, L=Contoh, ST=Contoh, C=ID
+Signer #1 certificate SHA-256 digest: 67479246f7dd984468c0b694225555147c1c02a8400364f7cf8e6ef784120594
+Signer #1 certificate SHA-1 digest: 88709ca2ab32d3a3fca867b2f65ea8b2c38f6547
+Signer #1 certificate MD5 digest: 20352e1cd20b217cfd1c912271c2d877
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 749b75b342e92b83f3b24e960d1c61b3ea0bc0211c541ab07e59eccd3ae4e63f
+Signer #1 public key SHA-1 digest: cf8ca593b3cda857c96d16efe5d0b6e451a65b00
+Signer #1 public key MD5 digest: c0286cae1caf0135cbd1bb52628b146c
+
+$ aapt2 dump permissions dist/stempel-dokumen-release.apk
+package: com.stempeldokumen.app
+
+$ aapt2 dump xmltree --file AndroidManifest.xml dist/stempel-dokumen-release.apk  (baris relevan)
+A: http://schemas.android.com/apk/res/android:allowBackup(0x01010280)=false
+A: http://schemas.android.com/apk/res/android:fullBackupContent(0x010104eb)=false
+A: http://schemas.android.com/apk/res/android:dataExtractionRules(0x0101063e)=@0x7f0d0000
+
+--- atribut application ---
+E: application (line=11)
+A: http://schemas.android.com/apk/res/android:theme(0x01010000)=@0x7f0b0009
+A: http://schemas.android.com/apk/res/android:label(0x01010001)=@0x7f0a0007
+A: http://schemas.android.com/apk/res/android:icon(0x01010002)=@0x7f090000
+A: http://schemas.android.com/apk/res/android:allowBackup(0x01010280)=false
+A: http://schemas.android.com/apk/res/android:supportsRtl(0x010103af)=true
+A: http://schemas.android.com/apk/res/android:extractNativeLibs(0x010104ea)=false
+A: http://schemas.android.com/apk/res/android:fullBackupContent(0x010104eb)=false
+A: http://schemas.android.com/apk/res/android:roundIcon(0x0101052c)=@0x7f090001
+A: http://schemas.android.com/apk/res/android:appComponentFactory(0x0101057a)="androidx.core.app.CoreComponentFactory" (Raw: "androidx.core.app.CoreComponentFactory")

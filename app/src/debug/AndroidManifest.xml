@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!-- QA-only host activity for debug instrumentation tests; excluded from release builds. -->
+        <activity
+            android:name=".ui.TestHostActivity"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboardHidden|density|fontScale|uiMode"
+            android:exported="false"
+            android:theme="@style/Theme.StempelDokumen" />
+    </application>
+
+</manifest>

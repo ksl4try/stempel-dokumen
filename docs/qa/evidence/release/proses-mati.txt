@@ -1,0 +1,23 @@
+﻿UJI PROSES MATI — BUILD RILIS (stempel-dokumen-release.apk, 30 Des 2026)
+Perangkat: AVD Medium_Phone_API_36.1 (emulator-5554), mode pesawat aktif
+
+1. Sebelum proses mati (editor berisi foto ktp_contoh.jpg + isian):
+   - Field "Untuk keperluan": "Sesi uji proses mati"  (ui-05-sebelum-proses-mati.xml)
+   - topResumedActivity: com.stempeldokumen.app/.MainActivity
+2. Proses dimatikan: adb shell am force-stop com.stempeldokumen.app
+   - adb shell pidof com.stempeldokumen.app -> exit code 1 (tidak ada proses)
+3. Aplikasi dijalankan ulang: adb shell am start -W -n com.stempeldokumen.app/.MainActivity
+   - Status: ok
+   - LaunchState: COLD
+   - TotalTime: 965 ms
+4. Setelah dijalankan ulang (ui-06-setelah-proses-mati.xml):
+   - Teks yang tampil: "Stempel foto dokumen sebelum dikirim." dan "Pilih Foto" (Beranda bersih)
+   - Jumlah EditText: 0
+   - Teks "Sesi uji proses mati" tidak ada; ui-06 identik dengan ui-04 (Home setelah Selesai) — 11361 byte
+5. Direktori berkas eksternal aplikasi:
+   - adb shell ls -la /sdcard/Android/data/com.stempeldokumen.app
+     -> ls: /sdcard/Android/data/com.stempeldokumen.app: No such file or directory (exit 1)
+6. Catatan: build rilis non-debuggable (flags=[ HAS_CODE ALLOW_CLEAR_USER_DATA ], tanpa DEBUGGABLE) sehingga
+   `run-as` tidak tersedia; pemeriksaan isi files/, cache/, databases/ lewat run-as dilakukan pada build debug
+   di docs/qa/e2e.md (hanya cache/ dan files/ kosong). Kode sumber tidak memiliki API persistensi apa pun
+   (lihat docs/qa/audit-privasi.md bagian 5).

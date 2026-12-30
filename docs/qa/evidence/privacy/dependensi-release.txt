@@ -1,0 +1,19 @@
+﻿Sumber: .\gradlew.bat :app:dependencies --configuration releaseRuntimeClasspath --console=plain
+Dependensi langsung (top-level) pada releaseRuntimeClasspath:
+  +--- org.jetbrains.kotlin:kotlin-stdlib:2.2.21
+  +--- androidx.core:core-ktx:1.18.0
+  +--- androidx.activity:activity-compose:1.12.4
+  +--- androidx.lifecycle:lifecycle-runtime-ktx:2.10.0 (*)
+  +--- androidx.lifecycle:lifecycle-runtime-compose:2.10.0 (*)
+  +--- androidx.lifecycle:lifecycle-viewmodel-compose:2.10.0
+  +--- androidx.compose:compose-bom:2026.01.01
+  +--- androidx.compose.ui:ui -> 1.10.2 (*)
+  +--- androidx.compose.ui:ui-graphics -> 1.10.2 (*)
+  +--- androidx.compose.ui:ui-tooling-preview -> 1.10.2
+  +--- androidx.compose.material3:material3 -> 1.4.0
+  \--- org.jetbrains.kotlinx:kotlinx-coroutines-android:1.10.2 (*)
+
+Pemindaian kata kunci jaringan/analytics/penyimpanan pada seluruh pohon dependensi (okhttp|retrofit|ktor|grpc|firebase|play-services|analytics|volley|gson|moshi|room|datastore|sqlite|work-runtime|browser|webkit|media3|exoplayer|ads|adjust|sentry|bugsnag|amplitude|mixpanel|segment|facebook|appsflyer|onesignal):
+  jumlah baris cocok: 0
+
+Jumlah baris pohon dependensi (termasuk transitif): 703

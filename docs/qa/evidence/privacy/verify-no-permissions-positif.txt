@@ -1,0 +1,13 @@
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :app:generateReleaseResValues UP-TO-DATE
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :app:processReleaseMainManifest UP-TO-DATE
+> Task :app:processReleaseManifest UP-TO-DATE
+
+> Task :app:verifyNoPermissions
+verifyNoPermissions: OK - no <uses-permission> in build\intermediates\merged_manifests\release\processReleaseManifest\AndroidManifest.xml
+
+BUILD SUCCESSFUL in 7s
+6 actionable tasks: 1 executed, 5 up-to-date

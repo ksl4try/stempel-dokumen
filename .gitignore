@@ -1,0 +1,27 @@
+# Build output
+/build/
+/app/build/
+.gradle/
+.kotlin/
+local.properties
+
+# Local QA / build artifacts (test exports, screenshots, packaged APKs)
+/artifacts/
+/dist/
+
+# Signing material — never commit
+*.jks
+*.keystore
+keystore.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Python tooling
+__pycache__/
+*.pyc

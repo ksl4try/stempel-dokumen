@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Stempel Dokumen</string>
+
+    <!-- Home (F-01) -->
+    <string name="home_title">Stempel foto dokumen sebelum dikirim.</string>
+    <string name="home_subtitle">Untuk KTP, KK, NPWP, dan dokumen penting lain.</string>
+    <string name="home_privacy_badge">100% offline · Tanpa izin internet</string>
+    <string name="home_privacy_sentence">Semua diproses di HP ini. Foto tidak pernah dikirim ke mana pun.</string>
+    <string name="home_step_1">1. Pilih foto</string>
+    <string name="home_step_2">2. Isi keperluan &amp; penerima</string>
+    <string name="home_step_3">3. Simpan hasil</string>
+    <string name="home_note">Stempel dirancang sulit dihapus tanpa merusak dokumen.</string>
+    <string name="home_cta">Pilih Foto</string>
+
+    <!-- Editor (F-03..F-05) -->
+    <string name="editor_title">Buat Stempel</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_change_photo">Ganti Foto</string>
+    <string name="preview_hint">Isi kedua kolom untuk melihat pratinjau stempel.</string>
+    <string name="preview_content_description">Pratinjau foto dengan stempel</string>
+    <string name="photo_content_description">Foto dokumen</string>
+    <string name="loading_preview">Memperbarui pratinjau…</string>
+    <string name="loading_photo">Memuat foto…</string>
+
+    <string name="field_purpose_label">Untuk keperluan</string>
+    <string name="field_purpose_placeholder">Contoh: Persyaratan pembukaan rekening</string>
+    <string name="field_recipient_label">Dikirim kepada</string>
+    <string name="field_recipient_placeholder">Contoh: PT Bank Contoh</string>
+    <string name="field_supporting">Huruf, angka, dan tanda baca umum.</string>
+    <string name="field_error_required">Kolom ini wajib diisi.</string>
+    <string name="field_counter">%1$d/60</string>
+
+    <string name="editor_date_label">Tanggal stempel</string>
+    <string name="editor_date_hint">Otomatis mengikuti tanggal hari ini</string>
+    <string name="action_save">Simpan Hasil</string>
+    <string name="status_saving">Menyimpan…</string>
+
+    <!-- Errors (F-02, F-05, F-08) -->
+    <string name="error_decode">Foto tidak dapat dibuka. Coba pilih foto lain.</string>
+    <string name="error_preview">Pratinjau tidak dapat dibuat. Coba pilih foto lain.</string>
+    <string name="error_save_storage">Gagal menyimpan. Pastikan ruang penyimpanan cukup, lalu coba lagi.</string>
+    <string name="error_save_memory">Foto terlalu besar untuk diproses di perangkat ini. Coba foto lain.</string>
+    <string name="error_save_unexpected">Terjadi kesalahan saat menyimpan. Silakan coba lagi.</string>
+    <string name="action_retry">Coba Lagi</string>
+
+    <!-- Discard dialog (F-12) -->
+    <string name="discard_title">Buang perubahan?</string>
+    <string name="discard_message">Foto dan isian ini tidak disimpan.</string>
+    <string name="discard_stay">Tetap di Sini</string>
+    <string name="discard_leave">Buang</string>
+
+    <!-- Success sheet (F-08) -->
+    <string name="success_title">Stempel tersimpan</string>
+    <string name="success_location">Tersimpan di Galeri (Pictures/StempelDokumen)</string>
+    <string name="success_file_name">Nama file: %1$s</string>
+    <string name="success_again">Buat Lagi</string>
+    <string name="success_done">Selesai</string>
+</resources>

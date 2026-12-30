@@ -1,0 +1,15 @@
+﻿--- cold start #1 ---
+Status: ok
+LaunchState: COLD
+TotalTime: 513
+WaitTime: 516
+--- cold start #2 ---
+Status: ok
+LaunchState: COLD
+TotalTime: 414
+WaitTime: 415
+--- cold start #3 ---
+Status: ok
+LaunchState: COLD
+TotalTime: 415
+WaitTime: 416

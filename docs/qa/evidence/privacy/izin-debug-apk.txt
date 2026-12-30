@@ -1,0 +1,9 @@
+﻿Verifikasi izin APK debug (T-102) - 30 Des 2026
+
+$ aapt2 dump permissions app/build/outputs/apk/debug/app-debug.apk
+package: com.stempeldokumen.app
+
+Merged manifest debug: app/build/intermediates/merged_manifests/debug/processDebugManifest/AndroidManifest.xml
+Jumlah baris <uses-permission>: 0
+
+APK debug: app-debug.apk 30.462.602 byte (tidak didistribusikan; FLAG_SECURE nonaktif untuk QA screenshot)

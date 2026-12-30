@@ -1,0 +1,51 @@
+﻿Pemindaian app/src/main (46 berkas .kt/.xml)
+Pola;jumlah;lokasi
+java\.net\.;0;
+okhttp;0;
+retrofit;0;
+ktor;0;
+HttpURLConnection;0;
+\bURL\(;0;
+Socket;0;
+InetAddress;0;
+WebView;0;
+loadUrl;0;
+android\.webkit;0;
+Firebase;0;
+Analytics;0;
+Telemetry;0;
+Crashlytics;0;
+Sentry;0;
+SharedPreferences;0;
+DataStore;0;
+getPreferences;0;
+SavedStateHandle;2;StampUiState.kt:17, StampViewModel.kt:44
+SQLite;0;
+Room;0;
+openOrCreateDatabase;0;
+createTempFile;0;
+cacheDir;0;
+getExternalFilesDir;0;
+filesDir;0;
+FileOutputStream;0;
+FileWriter;0;
+writeText;0;
+writeBytes;0;
+Log\.;0;
+println\(;0;
+printStackTrace;0;
+System\.out;0;
+System\.err;0;
+BuildConfig\.DEBUG;1;MainActivity.kt:25
+FLAG_SECURE;1;MainActivity.kt:26
+usesCleartextTraffic;0;
+setWebContentsDebuggingEnabled;0;
+getSharedPreferences;0;
+deleteFile;0;
+File\(;0;
+
+Keterangan temuan:
+- SavedStateHandle hanya muncul di komentar (StampUiState.kt:17, StampViewModel.kt:44) yang menegaskan sesi tidak pernah dipersistensi.
+- BuildConfig.DEBUG dan FLAG_SECURE hanya di MainActivity.kt:25-26; FLAG_SECURE dipasang saat build rilis (!DEBUG).
+- Tidak ada akses berkas langsung (File/FileOutputStream/FileWriter) di kode aplikasi; satu-satunya penulisan adalah MediaStoreStampSaver lewat ContentResolver.openOutputStream.
+- Tidak ada pemanggilan Log/println/printStackTrace/System.out/System.err di kode aplikasi.

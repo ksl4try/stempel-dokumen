@@ -1,0 +1,9 @@
+synthetic_12mp=3000x4000
+target_preview_ms=300
+target_export_ms=5000
+preview_ms=254.9,271.9,254.7,242.1,245.5
+preview_median_ms=254.7
+preview_controller_ms=440.1,441.7,465.3
+preview_controller_median_ms=441.7
+export_ms=960.8,1057.8,1093.1,737.4,783.1
+export_median_ms=960.8
