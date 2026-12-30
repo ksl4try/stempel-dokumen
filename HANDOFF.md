@@ -18,12 +18,12 @@
 
 | Field | Nilai |
 |---|---|
-| Diperbarui | 30 Desember 2026 — publikasi ulang ke repo GitHub baru |
-| Tugas aktif | **Tidak ada** — repo baru `https://github.com/ksl4try/stempel-dokumen` diisi dari **1 commit bersih** (`main`) + tag `v1.0`; tinggal pengguna menerbitkan Release `v1.0` dan mengunggah 2 aset |
-| Aktivitas terakhir | Repo baru dibuat pengguna; `git push -u origin main` dan `git push origin v1.0` berhasil; 177 berkas terunggah tanpa riwayat lama; terverifikasi via `git ls-remote origin` (branch + tag = commit yang sama) |
-| Langkah terverifikasi terakhir | 1 commit bersih (author/committer `114921179+ksl4try@users.noreply.github.com`); `git fsck --unreachable` kosong; 177 berkas; audit ulang: 0 email pribadi, 0 kata sandi/token/path username; unit test 113 lulus, `verifyNoPermissions` OK |
+| Diperbarui | 30 Desember 2026 — publikasi ulang ke repo GitHub baru selesai |
+| Tugas aktif | **Tidak ada** — repo publik `https://github.com/ksl4try/stempel-dokumen` berisi 1 commit bersih (`main` = `1262d59`) + tag `v1.0`; Release `v1.0` (label None) terbit dengan 2 aset terverifikasi |
+| Aktivitas terakhir | Pengguna menerbitkan ulang Release `v1.0` (tag `v1.0` → `1262d59`, target `main`, draft=false, prerelease=false); aset `stempel-dokumen-release.apk` (2.500.324 byte) + `stempel-dokumen-release.apk.sha256` (95 byte) diunduh ulang via HTTPS dan SHA-256 cocok dengan build lokal |
+| Langkah terverifikasi terakhir | GitHub API: visibility=public, commits=1 (author/committer noreply), releases=1; `git ls-remote origin`: `main` + tag `v1.0` = `1262d59`; SHA-256 APK terunduh = `ab4d2a11…b64d` = checksum rilis = build lokal; audit ulang: 0 email pribadi/kata sandi/token/path username |
 | Sedang dikerjakan | — |
-| Langkah berikutnya | **Tindakan pengguna:** buat GitHub Release dari tag `v1.0` (judul `Stempel Dokumen v1.0`, label **None**, target `main`), unggah `dist/stempel-dokumen-release.apk` + `dist/stempel-dokumen-release.apk.sha256`; pastikan repo ber-visibilitas **Public** |
+| Langkah berikutnya | — (opsional: tambahkan `LICENSE` bila ingin kode bebas dipakai/dimodifikasi; lihat §4) |
 | File berubah belum tercatat | — |
 | Jebakan baru | `gh` CLI tidak terpasang; credential helper Git for Windows = `manager` (push non-interaktif); PowerShell menganggap output stderr `git push` sebagai error padahal push berhasil — cek `git ls-remote origin` / `git status -sb`; repo kosong di GitHub kadang mengembalikan 404 di REST API beberapa saat setelah dibuat, `git ls-remote` tetap bisa merespons |
 | Kondisi emulator | APK rilis di Beranda, mode pesawat aktif, TalkBack off, `Pictures/StempelDokumen` kosong |
@@ -42,6 +42,7 @@
 - `30 Des 2026` — pengguna menjadikan repo **Public** dan menerbitkan rilis **`v1.0`** (target `994ee32`; aset `stempel-dokumen-release.apk` 2.500.324 byte, SHA-256 `ab4d2a11…b64d`, + `stempel-dokumen-release.apk.sha256`). Audit ulang pasca-publik via GitHub API: `visibility=public`, `prerelease=false`, `draft=false`, 1 branch (`main`) + 1 tag (`v1.0`), 0 fork/watch. Pemindaian 177 berkas pohon aktif + bukti: **bersih** (tanpa kata sandi/keystore/token/IP/username lokal/gmail). Catatan residual: commit lama hasil rewrite `8d08cdd` dan `b5b9486` masih dapat diakses lewat URL SHA di GitHub (tidak terjangkau dari branch); isinya hanya alamat email pribadi penulis (sudah lama publik di repo GitHub lain) dan path folder lokal di AGENTS/HANDOFF/dokumen, tanpa rahasia. Opsi pembersihan: hapus & buat ulang repo, atau minta GitHub Support purge.
 - `30 Des 2026` — pengguna **menghapus repo GitHub lama**; audit ulang pasca-hapus: tidak ada data pribadi/rahasia di 177 berkas (email hanya noreply di HANDOFF; metadata gambar bersih; isi APK bersih; DN sertifikat APK fiktif `CN=Stempel Dokumen Lokal, OU=QA, O=Lokal, L=Contoh, ST=Contoh, C=ID`). Sanitasi sisa path lokal mesin pengembang di AGENTS/HANDOFF/PRD/TASKS. Riwayat lokal di-squash menjadi 1 commit bersih + tag `v1.0`; reflog dihapus dan objek lama di-prune. Menunggu repo GitHub baru untuk push ulang.
 - `30 Des 2026` — pengguna membuat ulang repo `https://github.com/ksl4try/stempel-dokumen`; `main` (1 commit bersih) + tag `v1.0` di-push dan terverifikasi di remote (`git ls-remote origin`). Tidak ada riwayat lama yang terbawa. Menunggu pengguna menerbitkan Release `v1.0` + mengunggah 2 aset.
+- `30 Des 2026` — pengguna menerbitkan ulang **Release `v1.0`** (judul `Stempel Dokumen v1.0`, label None, target `main`, publik 02:36:34Z) dengan aset `stempel-dokumen-release.apk` (2.500.324 byte) + `stempel-dokumen-release.apk.sha256` (95 byte). Verifikasi: unduhan HTTPS aset cocok byte-per-byte (SHA-256 `ab4d2a11…b64d`), API repo `visibility=public`, `commits=1`, `releases=1`. Publikasi ulang selesai.
 
 ## 1. Yang sudah selesai (jangan diulang)
 
