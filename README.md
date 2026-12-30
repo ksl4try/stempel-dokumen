@@ -180,8 +180,6 @@ Semua skrip ada di `scripts/` dan didokumentasikan di [scripts/README.md](script
 
 | Dokumen | Isi |
 |---|---|
-| [AGENTS.md](AGENTS.md) | Panduan agen AI / pengembang baru: aturan keras, perintah, peta arsitektur, jebakan yang diketahui |
-| [HANDOFF.md](HANDOFF.md) | Status terkini & serah terima sesi: kondisi emulator, cara verifikasi ulang, template pembaruan saat serah terima |
 | [docs/PRD.md](docs/PRD.md) | Product requirements, NFR, metrik & kriteria rilis (§13) |
 | [docs/FITUR.md](docs/FITUR.md) | Spesifikasi fitur F-01…F-12, parameter stempel, copy UI |
 | [docs/TASKS.md](docs/TASKS.md) | Tracker 33 tugas + ringkasan serah terima T-605 |
